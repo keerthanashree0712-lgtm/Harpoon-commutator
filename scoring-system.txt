@@ -1,0 +1,5 @@
+SCORING SYSTEM
+
+Players earn points by completing objectives.
+The score represents player performance.
+Higher scores indicate better gameplay performance.
