@@ -1,0 +1,5 @@
+PLAYER INFORMATION
+
+The player controls the main game character.
+The character moves through the game environment.
+The player must complete the game objectives.
