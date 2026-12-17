@@ -1,0 +1,6 @@
+OBSTACLE DETAILS
+
+Obstacles create challenges during gameplay.
+Players must identify obstacles.
+Avoid collisions whenever possible.
+Obstacles make the game more interesting.
