@@ -1,0 +1,5 @@
+ENEMY INFORMATION
+
+Enemies provide additional gameplay challenges.
+Players should avoid enemy interactions.
+Enemy behaviour should make gameplay engaging.
