@@ -1,0 +1,6 @@
+PROJECT SUMMARY
+
+Harpoon Commutator is a 2D game project.
+The project focuses on interactive gameplay,
+player challenges and game objectives.
+It demonstrates basic game development concepts.
