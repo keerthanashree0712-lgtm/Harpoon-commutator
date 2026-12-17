@@ -1,0 +1,7 @@
+Game Features
+- Interactive gameplay
+- Player movement
+- Multiple levels
+- Obstacles and challenges
+- Score tracking
+- Winning and losing conditions
