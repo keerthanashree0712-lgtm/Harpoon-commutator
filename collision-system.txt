@@ -1,0 +1,5 @@
+COLLISION SYSTEM
+
+Collision detection identifies contact between objects.
+It helps manage interactions between the player
+and game obstacles.
