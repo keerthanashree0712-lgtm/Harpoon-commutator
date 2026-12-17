@@ -1,0 +1,7 @@
+TESTING NOTES
+
+Test player movement.
+Check game controls.
+Verify collision detection.
+Test game restart functionality.
+Check level progression.
