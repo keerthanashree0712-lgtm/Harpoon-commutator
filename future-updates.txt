@@ -1,0 +1,6 @@
+Future Improvements
+- Add more levels
+- Improve graphics
+- Add background music
+- Add new challenges
+- Improve player animations
