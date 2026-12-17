@@ -1,0 +1,6 @@
+BUG REPORT
+
+Record any gameplay issues.
+Identify the steps to reproduce each issue.
+Test possible fixes.
+Verify the game after corrections.
