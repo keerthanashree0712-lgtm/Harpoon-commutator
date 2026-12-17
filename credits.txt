@@ -1,0 +1,6 @@
+PROJECT CREDITS
+
+Project Name: Harpoon Commutator
+Project Type: 2D Game
+Development: Project Team
+Purpose: Educational Game Development Project.
